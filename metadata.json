@@ -1,0 +1,6 @@
+{
+  "name": "CHRONO LUXE",
+  "description": "Luxury watch e-commerce storefront and full LocalStorage + IndexedDB admin panel with live storefront synchronization and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

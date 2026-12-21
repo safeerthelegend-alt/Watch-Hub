@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* European Storefront Palette */
+  --color-alabaster: #F6F4EF;
+  --color-porcelain: #FAF9F6;
+  --color-linen: #EDEAE2;
+  --color-ink: #1A1A1A;
+  --color-stone-muted: #6B665E;
+  --color-bronze: #9A7B3E;
+  --color-bronze-dark: #7E632E;
+
+  /* Admin Dark Luxury Palette */
+  --color-obsidian: #0A0A0B;
+  --color-obsidian-soft: #121215;
+  --color-obsidian-elevated: #17171C;
+  --color-ivory: #F5F2EB;
+  --color-taupe: #A19B90;
+  --color-gold: #C9A84C;
+  --color-gold-hover: #DFC26F;
+}
+
+@layer base {
+  html {
+    background-color: #F6F4EF;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F6F4EF;
+    color: #1A1A1A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EDEAE2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4BDB0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9A7B3E;
+}
